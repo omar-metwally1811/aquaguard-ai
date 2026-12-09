@@ -1,0 +1,11 @@
+# AquaGuard AI - exact versions the project was built and tested with (Python 3.13).
+# scikit-learn is pinned exactly because the saved model (joblib) must be loaded
+# with the same version it was trained with.
+pandas==3.1.2
+numpy==2.5.5
+scikit-learn==1.9.1
+shap==0.54.1
+matplotlib==3.11.2
+plotly==7.2.0
+streamlit==1.68.0
+joblib==1.6.0

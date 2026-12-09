@@ -1,0 +1,43 @@
+{
+  "n_samples": 3276,
+  "n_features": 9,
+  "class_counts": {
+    "Non-potable": 1998,
+    "Potable": 1278
+  },
+  "rows_with_missing": 1265,
+  "duplicates": 0,
+  "missing_pct": {
+    "Sulfate": 23.84,
+    "ph": 14.99,
+    "Trihalomethanes": 4.95,
+    "Hardness": 0.0,
+    "Solids": 0.0,
+    "Chloramines": 0.0,
+    "Conductivity": 0.0,
+    "Organic_carbon": 0.0,
+    "Turbidity": 0.0
+  },
+  "outliers": {
+    "ph": 46,
+    "Hardness": 83,
+    "Solids": 47,
+    "Chloramines": 61,
+    "Sulfate": 41,
+    "Conductivity": 11,
+    "Organic_carbon": 25,
+    "Trihalomethanes": 33,
+    "Turbidity": 19
+  },
+  "target_correlation": {
+    "Solids": 0.0337,
+    "Organic_carbon": -0.03,
+    "Chloramines": 0.0238,
+    "Sulfate": -0.0236,
+    "Hardness": -0.0138,
+    "Conductivity": -0.0081,
+    "Trihalomethanes": 0.0071,
+    "ph": -0.0036,
+    "Turbidity": 0.0016
+  }
+}
